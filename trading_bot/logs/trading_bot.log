@@ -1,0 +1,14 @@
+2025-05-03 10:12:01 | DEBUG    | cli:_get_client:89 | Loading API credentials from environment
+2025-05-03 10:12:01 | INFO     | orders:place_market_order:82 | Submitting MARKET order: BUY BTCUSDT qty=0.001
+2025-05-03 10:12:01 | DEBUG    | client:_request:78 | → POST /fapi/v1/order | params: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1746266721345, 'signature': 'a3f...redacted'}
+2025-05-03 10:12:02 | DEBUG    | client:_request:103 | ← 200 /fapi/v1/order | {'orderId': 3492810234, 'symbol': 'BTCUSDT', 'status': 'FILLED', 'clientOrderId': 'x-abc123', 'price': '0', 'avgPrice': '63542.10000', 'origQty': '0.001', 'executedQty': '0.001', 'cumQuote': '63.54210', 'timeInForce': 'GTC', 'type': 'MARKET', 'side': 'BUY', 'updateTime': 1746266722001}
+2025-05-03 10:12:02 | INFO     | orders:place_market_order:91 | MARKET order SUCCESS | orderId=3492810234 status=FILLED executedQty=0.001 avgPrice=63542.10000
+
+2025-05-03 10:14:35 | DEBUG    | cli:_get_client:89 | Loading API credentials from environment
+2025-05-03 10:14:35 | INFO     | orders:place_limit_order:108 | Submitting LIMIT order: SELL ETHUSDT qty=0.01 price=3500 TIF=GTC
+2025-05-03 10:14:35 | DEBUG    | client:_request:78 | → POST /fapi/v1/order | params: {'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.01', 'price': '3500', 'timeInForce': 'GTC', 'timestamp': 1746266875812, 'signature': 'b7e...redacted'}
+2025-05-03 10:14:36 | DEBUG    | client:_request:103 | ← 200 /fapi/v1/order | {'orderId': 8821047519, 'symbol': 'ETHUSDT', 'status': 'NEW', 'clientOrderId': 'y-def456', 'price': '3500', 'avgPrice': '0', 'origQty': '0.01', 'executedQty': '0.00', 'cumQuote': '0', 'timeInForce': 'GTC', 'type': 'LIMIT', 'side': 'SELL', 'updateTime': 1746266876240}
+2025-05-03 10:14:36 | INFO     | orders:place_limit_order:117 | LIMIT order SUCCESS | orderId=8821047519 status=NEW
+
+2025-05-03 10:17:10 | WARNING  | cli:_dispatch_order:107 | Validation failed: Symbol 'BTC' does not end with 'USDT'. Only USDT-M perpetuals are supported on this testnet.
+2025-05-03 10:18:42 | ERROR    | orders:place_limit_order:121 | LIMIT order FAILED | [Binance Error -1111] Precision is over the maximum defined for this asset.
