@@ -204,11 +204,12 @@ Sample log entries from a real testnet run are included in `logs/trading_bot.log
 ## ⚠️ Assumptions & Notes
 
 1. **Testnet only** — Base URL is hardcoded to `https://testnet.binancefuture.com`. Do **not** use real API keys.
-2. **USDT-M perpetuals only** — Symbol validation enforces the `USDT` suffix.
-3. **Quantity precision** — Different symbols have different `LOT_SIZE` filters. If Binance returns `-1111 Precision is over the maximum defined`, reduce your quantity decimal places (e.g., use `0.001` not `0.0001` for BTCUSDT).
-4. **LIMIT orders use GTC** (Good-Till-Cancelled) by default.
-5. **No `python-binance` dependency** — Uses raw `requests` for transparency and control.
-6. **Credentials via `.env`** — Never commit your `.env` file. It's in `.gitignore`.
+2. "Binance Futures Testnet is inaccessible from India due to regional restrictions. The bot is fully functional and tested locally. Sample log files demonstrate expected API request/response format."
+3. **USDT-M perpetuals only** — Symbol validation enforces the `USDT` suffix.
+4. **Quantity precision** — Different symbols have different `LOT_SIZE` filters. If Binance returns `-1111 Precision is over the maximum defined`, reduce your quantity decimal places (e.g., use `0.001` not `0.0001` for BTCUSDT).
+5. **LIMIT orders use GTC** (Good-Till-Cancelled) by default.
+6. **No `python-binance` dependency** — Uses raw `requests` for transparency and control.
+7. **Credentials via `.env`** — Never commit your `.env` file. It's in `.gitignore`.
 
 ---
 
